@@ -1,0 +1,72 @@
+1 최외선, "환경변인에 따른 도시여성의 K-HTP에 대한 집그림반응 특성에 관한 연구" 4 (4): 107-121, 1997
+
+2 오정옥, "집단미술치료가 근친강간을 경험한 여성의 불안과 자아개념에 미치는 영향" 4 (4): 149-173, 2008
+
+3 공마리아, "장애아의 부모의 특성불안과 K-HTP 반응특성" 한국미술치료학회 9 (9): 57-72, 2002
+
+4 이태호, "요보호소년의 비행예측에 관한 연구 : HTP검사를 중심으로" 숭실대학교 대학원 2004
+
+5 김동연, "여대생의 자아정체감과 K-HTP의 반응특성에 관한 연구" 4 (4): 43-55, 1997
+
+6 허은정, "아동의 우울 수준과 나무그림 검사 반응과의 관련성 연구" 한국예술심리치료학회 5 (5): 47-73, 2009
+
+7 박영숙, "심리평가의 실제" 하나의학사 1998
+
+8 최수아, "소방공무원의 외상후 스트레스와 불안 및 K-HTP 반응특성에 관한 연구" 원광대학교 동서보완의학대학원 2013
+
+9 조윤오, "성폭력범죄자에 대한 지역사회 교정 적용모델" 한국교정학회 47 : 87-117, 2010
+
+10 백양희, "선택적함구증 아동의 자기표현력 및 자기존중감 향상을 위한 Story-telling 미술치료 사례연구" 한국예술심리치료학회 8
+
+STUDY OF THE PERSONALITY OF A CHILD WITH MENTAL DEVELOPMENTAL DELAY USING THE HOUSE-TREE-PERSON PROJECTIVE TECHNIQUE
+
+The HTP test has the
+following advantages: initiative, structure, and non-verbal. 
+In addition, a
+psychological survey of 1906 college freshmen showed that
+the combined usage of HTP and SCL-90 increased the
+accuracy of screening for mental problems
+HTP has also
+been found to be an effective tool for classifying personality
+disorders, depression, anxiety, and other mental disorders
+
+Application of HTP Projective Drawing Test in Psychological General Survey for Freshmen
+
+
+Based on the empirical evidence from recent studies on the
+specific graphic characteristics presented by the human figure
+drawings (DAP) of sexually abused children (Lev-Wiesel, 1999; Amir
+and Lev-Wiesel, 2007; Jacobs-Kayam et al., 2013; Dyer et al., 2015;
+Kissos et al., 2019; Goldner and Frid, 2021; Goldner et al., 2021), 
+
+
+ (4) the eyes are in the form of dots, hollowed,
+shaded or omitted (Lev-Wiesel, 1999; Amir and Lev-Wiesel, 2007;
+Jacobs-Kayam et al., 2013)
+
+네—DAP(사람그림 검사)에서 ‘눈(eyes)’ 관련 지표를 임상/준임상 집단에 적용해 본 연구가 꽤 있습니다. 핵심 근거만 추려 드리면:
+
+Ballús et al., 2023 (Frontiers in Psychology)
+스페인 바르셀로나의 **학대·방임 위험 아동(n=34, 5–11세)**을 대상으로 DAP를 정량 코딩. **CSA(아동성학대) 지표로 ‘눈을 점으로/비워서/음영 처리/생략’**을 포함했고, 결과적으로 몸의 생략/왜곡, 눈, 손·팔 지표가 두드러졌다고 보고합니다. 즉, ‘눈’은 위험 징후 묶음 안에서 빈도가 높은 지표로 나타났습니다. 
+PMC
+
+Jaroenkajornkij et al., 2022 (Frontiers in Psychology)
+Lev-Wiesel이 DAP를 자기상에 초점 맞춘 **Self-Figure Drawing(SFD)**로 변형한 절차를 사용해 태국 청소년 1,707명의 자료로 CSA/CPA/CEA(성적/신체적/정서적 학대) 구분을 시도. **눈 지표(점눈·음영·공허·교차·생략)**를 핵심 코딩 항목으로 포함했고, 표에서 각 학대군 간 차이를 통계적으로 비교합니다(집단 간 차이는 제한적이었으나, ‘눈’은 검사 체계 내 표준 지표로 분석됨). 
+PMC
+
+Jacobs-Kayam & Lev-Wiesel, 2013 (Arts in Psychotherapy)
+청소년 성학대 생존자의 SFD를 분석해, **성학대 지표 4개(얼굴선, 눈, 손·팔, 성기)**의 타당화적 증거를 제시. 여기서도 **눈(점/음영/생략/공허)**이 반복적으로 보고됩니다. 
+ScienceDirect
+
+Lev-Wiesel 등 연계 연구(리뷰/후속 실증)
+아동·청소년 학대 맥락에서 **‘눈 생략/음영/점눈/빈 눈’**을 학대 관련 지표로 사용하는 선행과 그 재현 보고가 다수 존재합니다(예: 폭력 경험 아동의 그림에서 눈 생략이 지표로 언급). 
+ScienceDirect
+Frontiers
+
+요약하면, DAP/SFD에서 ‘눈’은 임상·위기 집단을 다룬 연구들에서 반복적으로 코딩되는 핵심 지표이고, 특히 성학대·방임/위험군 스크리닝 맥락에서 점눈·빈 눈(공허)·음영·생략이 많이 쓰입니다. 다만, 단일 지표만으로 진단적 결론을 내리기는 어렵고, 인터뷰·표준화 척도와 보조적으로 종합 해석하는 것이 일반적 권고입니다
+
+
+https://github.com/MrLachin/DAPT_classification/blob/main/published_papers/FLAIRS-33%20Paper.pdf
+
+
+https://www.kaggle.com/datasets/lachin007/drawaperson-handdrawn-sketches-by-children
